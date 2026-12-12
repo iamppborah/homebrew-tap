@@ -1,6 +1,6 @@
 cask "r2" do
-  version "0.3.27"
-  sha256 "bbffef7f92b9767d1230c664dc96a3a1a0d99864d3eff65df20bb15cc8c5eafd"
+  version "0.3.32"
+  sha256 "2e7cf49bd4264a49653bdcc98bfcd6a9c6cb635a7753dababeb8063c298d627e"
 
   url "https://github.com/dickwu/r2/releases/download/v#{version}/r2_#{version}_aarch64.dmg"
   name "R2 Client"
