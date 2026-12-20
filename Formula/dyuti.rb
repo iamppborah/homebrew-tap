@@ -1,17 +1,16 @@
 class Dyuti < Formula
   desc "Display brightness TUI and CLI for macOS (built-in and DDC/CI monitors)"
   homepage "https://github.com/iamppborah/dyuti"
-  url "https://github.com/iamppborah/dyuti/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c713e4a3b0f6e3c44fc2efd2feb768485fbe0cf62dc25cf8cc25154b9f5111c5"
+  url "https://github.com/iamppborah/dyuti/releases/download/v0.1.0/dyuti-v0.1.0-aarch64-apple-darwin.tar.gz"
+  version "0.1.0"
+  sha256 "be8c4e40823cb8f5789f7b746b0dea6ffe283280bfbdf1ee0b59ba3f3e2b9f2b"
   license "MIT"
-  head "https://github.com/iamppborah/dyuti.git", branch: "main"
 
-  depends_on "rust" => :build
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :ventura
 
   def install
-    system "cargo", "install", *std_cargo_args
+    bin.install "dyuti"
   end
 
   test do
